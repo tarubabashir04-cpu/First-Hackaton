@@ -1,15 +1,319 @@
-@keyframes fadeSlideUp {
-  0% {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f6f3;
+  color: #12294d;
+ 
+}
+
+/* ---------- Header ---------- */
+.header {
+  background-color: white;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d7e0da;
+  border-radius: 40px;
+  margin-top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  box-shadow: -3px 0 7px grey;
+   position: sticky; top: 0; z-index: 10;
+}
+   
+
+
+
+.nav-right a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: rgb(14, 80, 8);
+  font-size: 18px;
+  padding-right: 40px;
+  font-weight: 500;
+}
+
+.nav-right a:hover {
+  color: rgb(10, 42, 131);
+
+
+}
+
+
+/* ---------- Hero (landing page) ---------- */
+.hero {
+  background-color: #d2ffb3;
+  border: 1px solid #d7e0da;
+  border-radius: 15px;
+  margin: 40px;
+  padding: 50px;
+  box-shadow: -3px 0 9px grey;
+
+}
+
+.hero h1 {
+  font-weight: 600;
+  margin: 0;
+  font-size: 40px;
+}
+
+.pp {
+  font-size: 20px;
+}
+
+.green-text {
+  color: #1f7a45;
+}
+
+
+.hero input {
+  width: 70%;
+  padding: 12px;
+  border: 1px solid hsl(140, 13%, 86%);
+  border-radius: 8px;
+  box-shadow: 0 3px 5px grey;
+}
+
+.hero button {
+  background-color: #1f7a45;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-left: 10px;
+  box-shadow: 0 3px 5px grey;
+}
+
+.hero button:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+/* ---------- 4 service cards ---------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+ margin-left: 10px;
+  margin-right: 10px;
+  /* background-color: #1f5fa8; */
+  justify-content: space-evenly;
+
 }
 
 .card {
-  animation: fadeSlideUp 0.8s ease-out forwards;
+  background-color: white;
+  border: 1px solid #a3a3a3;
+  border-radius: 12px;
+  padding: 20px;
+  width: 23%;
+  min-width: 130px;
+  text-align: center;
 }
+
+.card h3 {
+  font-size: 14px;
+  margin: 8px 0 4px 0;
+}
+
+.card p {
+  font-size: 12px;
+  color: gray;
+  margin: 0;
+} 
+
+/* rang wale gol circles */
+ .circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.green      { background-color: #d7e0da }
+.lightgreen { background-color: #d7e0da }
+.blue       { background-color:#d7e0da }
+  
+.navy       { background-color: #d7e0da } 
+
+/* ---------- Providers page ---------- */
+/* Providers */
+hr{
+  width: 100%;
+  height: 10px;
+}
+.section-title {
+    color:  rgb(14, 80, 8);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.form-select{
+  padding: 10px 10px;
+  border-radius: 15px;
+  background-color:  #d7e0da ;
+}
+.view{
+  border: none;
+  border-radius: 20px;
+}
+option{
+  font-size: medium;
+  font-weight: 400;
+}
+.provider-card {
+    background:#d2ffb3 ;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.provider-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #00000018;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-circle {
+    width: 45px;
+    height: 45px;
+    background: rgb(10, 42, 131);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.profile h6 {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.profile p {
+    font-size: 12px;
+    color: #666;
+    margin: 3px 0;
+}
+
+.verified {
+    background: var(--green);
+    color:  #12294d;
+    font-size: 11px;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 12px 0;
+}
+
+.provider-card > p {
+    font-size: 12px;
+    color: #555;
+}
+hr{
+  width: 100%;
+  height: 10px;
+}
+.Providers-box{
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+
+}
+ 
+
+
+
+
+/* Profile */
+.detail-area{
+  display: flex;
+  flex-direction: row;
+}
+.profile-card { background: var(--card); border-color: var(--border) !important; }
+.avatar { width: 64px; height: 64px; background: #cfe3d6; }
+.badge-verified { background: #2e9e4f; font-size: 10px; }
+
+/* Cards */
+.info-card { border-color: var(--border); min-height: 170px; }
+.chip { background: var(--blue); font-size: 10px; }
+
+/* Button */
+.btn-sahulat {
+  background: var(--green);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+/* Form */
+.form-label { font-size: 11px; font-weight: 700; color: var(--navy); }
+.form-control { font-size: 12px; border-color: var(--border); }
+.invalid-feedback { font-size: 10px; }
+
+/* Success */
+.success-box {
+  background: #e6f3ea;
+  border-color: var(--green);
+  color: #1c6a3a;
+  font-size: 11px;
+  font-weight: 700;
+}
+:root {
+  --navy: #1a3a5c;
+  --card: #f3f7f5;
+  --border: #cfdcd5;
+}
+
+body {
+  background: #fff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.text-navy { color: var(--navy); }
+
+/* Booking card */
+.booking-item {
+  background: var(--card);
+  border-color: var(--border) !important;
+}
+
+.booking-name { font-size: 14px; }
+.booking-time { font-size: 11px; color: #3b4148; }
+
+/* Status pills */
+.status {
+  min-width: 90px;
+  padding: 5px 0;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.status-pending   { background: #e8b339; color: #2b2f33; }
+.status-confirmed { background: #2a5db0; color: #fff; }
+.status-completed { background: #2e9e4f; color: #fff; }
+.status-cancelled { background: #d64545; color: #fff; }
+
+/* Media query: chhote phones par pill thodi chhoti */
+@media (max-width: 400px) {
+  .status { min-width: 76px; }
+  .booking-name { font-size: 13px; }
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background-color: #12294d;
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  padding: 30px;
+  margin-top: 30px;
+} 
 

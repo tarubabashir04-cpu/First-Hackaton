@@ -2,18 +2,288 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hackaton </title>
-    <link rel="stylesheet" href="./bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackaton </title>
+  <link rel="stylesheet" href="./bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 
 <body>
-    <div class="card">Hello World</div>
-    
+  <!-- HEADER  -->
+  <div class="header">
+    <div class="logo"><img src="Sahulat Overlapping Circles Logo.png" alt="" width="220" height="80"></div>
+    <div class="nav-right">
 
-    <script src="./bootstrap-6.0.0-alpha.2-dist/js/bootstrap.js"></script>
+      <a href="#services">services</a>
+      <a href="#providers">providers</a>
+
+      <a href="">Booking Form</a>
+    </div>
+  </div>
+  <!-- HERO -->
+  <div class="hero">
+    <a href="#services"></a>
+    <h1>Everyday services,</h1>
+    <h1 class="green-text">one app.</h1>
+    <p class="pp">Book home services in Urdu or English.</p>
+
+    <input type="text" placeholder="Search plumber, electrician...">
+    <button>Search</button>
+  </div>
+
+  <!-- 4 SERVICE CARDS -->
+  <div class="cards">
+
+    <div class="card">
+      <div class="circle green"></div>
+      <h3>Home Services</h3>
+      <p>Plumber, AC...</p>
+    </div>
+
+    <div class="card">
+      <div class="circle lightgreen"></div>
+      <h3>Health</h3>
+      <p>Doctors</p>
+    </div>
+
+    <div class="card">
+      <div class="circle blue"></div>
+      <h3>Bills &amp; Top-ups</h3>
+      <p>Pay online</p>
+    </div>
+
+    <div class="card">
+      <div class="circle navy"></div>
+      <h3>Education</h3>
+      <p>Tutors</p>
+    </div>
+
+  </div>
+  <!-- PROVIDERS -->
+  <hr>
+  <div class="Providers-box">
+    <a href="#providers"></a>
+    <div class="container mt-5 provider-main" id="providers">
+
+      <h2 class="section-title">Home Services providers </h2>
+
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-md-3">
+          <select class="form-select">
+            <option>Category: All</option>
+            <option>Plumber</option>
+            <option>Electrician</option>
+            <option>Cleaning</option>
+            <option>AC Repair</option>
+          </select>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <select class="form-select">
+            <option>Area: All</option>
+            <option>Gulshan</option>
+            <option>DHA</option>
+            <option>Malir</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row g-3">
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="provider-card">
+            <div class="profile">
+              <div class="profile-circle"></div>
+              <div>
+                <h6>Ayesha Khan</h6>
+                <p>Plumber</p>
+              </div>
+            </div>
+            <span class="verified">Verified</span>
+            <span class="float-end">★ 4.8</span>
+            <p>Area: Gulshan, Clifton</p>
+            <button class="btn-blue w-100 view">View Profile</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="provider-card">
+            <div class="profile">
+              <div class="profile-circle"></div>
+              <div>
+                <h6>Bilal Ahmed</h6>
+                <p>Electrician</p>
+              </div>
+            </div>
+            <span class="verified">Verified</span>
+            <span class="float-end">★ 4.6</span>
+            <p>Area: DHA, Saddar</p>
+            <button class="btn-blue w-100 view">View Profile</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="provider-card">
+            <div class="profile">
+              <div class="profile-circle"></div>
+              <div>
+                <h6>Sana Malik</h6>
+                <p>Cleaning</p>
+              </div>
+            </div>
+            <span class="verified">Verified</span>
+            <span class="float-end">★ 4.9</span>
+            <p>Area: North Nazimabad</p>
+            <button class="btn-blue w-100 view ">View Profile</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="provider-card">
+            <div class="profile">
+              <div class="profile-circle"></div>
+              <div>
+                <h6>Usman Ali</h6>
+                <p>AC Repair</p>
+              </div>
+            </div>
+            <span class="verified">Verified</span>
+            <span class="float-end">★ 4.7</span>
+            <p>Area: Korangi</p>
+            <button class="btn-blue w-100 view">View Profile</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="provider-card">
+            <div class="profile">
+              <div class="profile-circle"></div>
+              <div>
+                <h6>Ahmed Raza</h6>
+                <p>Electrician</p>
+              </div>
+            </div>
+            <span class="verified">Verified</span>
+            <span class="float-end">★ 4.5</span>
+            <p>Area: Gulistan-e-Johar</p>
+            <button class="btn-blue w-100 view">View Profile</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="provider-card">
+            <div class="profile">
+              <div class="profile-circle"></div>
+              <div>
+                <h6>Zain Sheikh</h6>
+                <p>Carpenter</p>
+              </div>
+            </div>
+            <span class="verified">Verified</span>
+            <span class="float-end">★ 4.4</span>
+            <p>Area: Malir</p>
+            <button class="btn-blue w-100 view">View Profile</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <hr>
+ 
+  <!-- Screen 4: Booking form -->
+  <section class="screen container mb-5">
+
+
+    <main class="p-3 p-md-4">
+      <h1 class="h5 fw-bold text-navy mb-4">Book Ayesha Khan</h1>
+
+      <form class="row g-4 mb-4">
+        <div class="col-md-6">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control" >
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Phone</label>
+          <input type="text" class="form-control is-invalid" >
+         
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Area</label>
+          <input type="text" class="form-control" >
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Date</label>
+          <input type="text" class="form-control">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Time slot</label>
+          <input type="text" class="form-control" >
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Notes</label>
+          <input type="text" class="form-control">
+        </div>
+      </form>
+
+      <button class="btn btn-sahulat confirm-btn px-4 py-3" type="button">Confirm booking</button>
+
+    </main>
+
+  </section>
+ <main class="container-fluid p-3 p-md-4 last">
+    <h1 class="h4 fw-bold text-navy mb-3">My Bookings</h1>
+
+    <div class="booking-item d-flex justify-content-between align-items-center border rounded-3 p-3 mb-3">
+      <div>
+        <h2 class="booking-name fw-bold text-navy mb-1">Ayesha Khan - Plumber</h2>
+        <p class="booking-time mb-0">12 Dec, 10:00 AM</p>
+      </div>
+      <span class="badge rounded-pill status status-pending">Pending</span>
+    </div>
+
+    <div class="booking-item d-flex justify-content-between align-items-center border rounded-3 p-3 mb-3">
+      <div>
+        <h2 class="booking-name fw-bold text-navy mb-1">Bilal Ahmed - Electrician</h2>
+        <p class="booking-time mb-0">14 Dec, 02:00 PM</p>
+      </div>
+      <span class="badge rounded-pill status status-confirmed">Confirmed</span>
+    </div>
+
+    <div class="booking-item d-flex justify-content-between align-items-center border rounded-3 p-3 mb-3">
+      <div>
+        <h2 class="booking-name fw-bold text-navy mb-1">Sana Malik - Cleaning</h2>
+        <p class="booking-time mb-0">02 Dec, 11:00 AM</p>
+      </div>
+      <span class="badge rounded-pill status status-completed">Completed</span>
+    </div>
+
+    <div class="booking-item d-flex justify-content-between align-items-center border rounded-3 p-3 mb-3">
+      <div>
+        <h2 class="booking-name fw-bold text-navy mb-1">Usman Ali - AC Repair</h2>
+        <p class="booking-time mb-0">30 Nov, 04:00 PM</p>
+      </div>
+      <span class="badge rounded-pill status status-cancelled">Cancelled</span>
+    </div>
+  </main>
+
+
+  <!-- FOOTER -->
+  <div class="footer">
+    &copy; 2026 Sahulat - one app for everyday services
+  </div>
+
+
+  <script src="./bootstrap-6.0.0-alpha.2-dist/js/bootstrap.js"></script>
 </body>
 
 </html>
